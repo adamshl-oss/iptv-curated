@@ -171,12 +171,12 @@
       "auto_healing": {
         "enabled": true,
         "recovery_allowed": true,
-        "failure_streak": 0,
+        "failure_streak": 1,
         "success_streak": 0,
         "prior_status": "verified_official_signed_source",
         "prior_reason": "Official Echorouk live-player HLS renewed automatically from the broadcaster's current signed source.",
-        "last_failure": "2026-11-05T16:35:27Z",
-        "last_evidence": "1:h264/aac 1280x720, moving; 2:http_502; 3:h264/aac 1280x720, moving; sustained:skipped_after_startup_failure; apple:skipped_after_startup_failure",
+        "last_failure": "2026-12-03T07:27:24Z",
+        "last_evidence": "1:http_502; 2:motion_rc8:[in#0 @ 0x12f605f70] Error opening input: Server returned 5XX Server Error reply; 3:h264/aac 1280x720, moving; sustained:skipped_after_startup_failure; apple:skipped_after_startup_failure",
         "last_recovery": "2026-11-04T01:59:24Z"
       }
     },
@@ -342,10 +342,10 @@
       "publish": true,
       "auto_healing": {
         "enabled": true,
-        "failure_streak": 0,
+        "failure_streak": 1,
         "success_streak": 0,
-        "last_failure": "2026-11-05T17:43:59Z",
-        "last_evidence": "1:h264/aac 720x576, moving; 2:h264/aac 720x576, moving; 3:h264/aac 720x576, moving; sustained:short_media_7.2s,network_errors_6; media=7.2s; wall=15.6s; lag=8.3s; freezes=0/0.0s/max0.0s; errors=6; apple:player_error:resource unavailable",
+        "last_failure": "2026-12-03T07:27:24Z",
+        "last_evidence": "1:h264/aac 720x576, moving; 2:h264/aac 720x576, moving; 3:h264/aac 720x576, moving; sustained:ffmpeg_rc124,short_media_51.7s,buffering_53.3s; media=51.7s; wall=105.0s; lag=53.3s; freezes=0/0.0s/max0.0s; errors=0; apple:advance_ratio_0.482,total_stall_31.1s,long_stall_31.1s; startup=1.3s; observed=60.1s; advancing=28.9s/0.482; waiting=31.1s; stalls=1/31.1s/max31.1s; discontinuities=1",
         "recovery_allowed": true,
         "prior_status": "verified_cloud",
         "prior_reason": "Exact live channel retained from the verified lineup behind an always-on public endpoint.",
@@ -388,11 +388,11 @@
       "auto_healing": {
         "enabled": true,
         "recovery_allowed": true,
-        "failure_streak": 0,
+        "failure_streak": 1,
         "success_streak": 0,
-        "last_evidence": "1:h264/aac 1280x720, moving; 2:ffmpeg_rc8:[in#0 @ 0x12fe05810] Error opening input: Server returned 5XX Server Error reply; 3:h264/aac 1280x720, moving; sustained:skipped_after_startup_failure; apple:skipped_after_startup_failure",
+        "last_evidence": "1:reprobe_failed; 2:h264/aac 1280x720, moving; 3:no_video_codec; sustained:skipped_after_startup_failure; apple:skipped_after_startup_failure",
         "last_recovery": "2026-11-04T02:45:24Z",
-        "last_failure": "2026-11-05T14:52:27Z",
+        "last_failure": "2026-12-03T07:27:24Z",
         "prior_status": "verified_dynamic_apple_relay",
         "prior_reason": "Exact first-party Echorouk News player resolved dynamically through its public challenge/sign flow and proxied through stable Apple-player URLs. The public 720p route passed three moving H.264/AAC decodes, a continuous 60-second transport gate, current NEWS branding/ticker inspection, and 60 seconds of native AVPlayer playback with no stalls."
       }
