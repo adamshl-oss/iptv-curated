@@ -18,16 +18,16 @@
         },
         "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/echorouk/tv/live.m3u8": {
           "url": "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/echorouk/tv/live.m3u8",
-          "checked_at": "2026-11-05T19:24:02.483216+00:00",
-          "failure_streak": 0,
-          "playback_passed": true,
-          "quality_passed": true,
+          "checked_at": "2026-12-03T06:29:20.780939+00:00",
+          "failure_streak": 1,
+          "playback_passed": false,
+          "quality_passed": false,
           "details": [
-            "1:h264/aac 1280x720, moving",
-            "2:h264/aac 1280x720, moving",
-            "3:h264/aac 1280x720, moving",
-            "sustained:sustained_ok; media=60.0s; wall=65.4s; lag=5.4s; freezes=0/0.0s/max0.0s; errors=0",
-            "apple:apple_ok; startup=3.0s; observed=60.0s; advancing=60.0s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
+            "1:http_502",
+            "2:no_video_codec",
+            "3:no_video_codec",
+            "sustained:skipped_after_startup_failure",
+            "apple:skipped_after_startup_failure"
           ]
         }
       }
@@ -36,16 +36,16 @@
       "sources": {
         "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/free/al24": {
           "url": "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/free/al24",
-          "checked_at": "2026-11-05T19:24:02.483216+00:00",
-          "failure_streak": 0,
-          "playback_passed": true,
-          "quality_passed": true,
+          "checked_at": "2026-12-03T06:29:20.780939+00:00",
+          "failure_streak": 1,
+          "playback_passed": false,
+          "quality_passed": false,
           "details": [
             "1:h264/aac 1920x1080, moving",
-            "2:h264/aac 1920x1080, moving",
+            "2:no_video_codec",
             "3:h264/aac 1920x1080, moving",
-            "sustained:sustained_ok; media=60.0s; wall=67.3s; lag=7.3s; freezes=0/0.0s/max0.0s; errors=0",
-            "apple:apple_ok; startup=1.9s; observed=60.1s; advancing=60.1s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
+            "sustained:skipped_after_startup_failure",
+            "apple:skipped_after_startup_failure"
           ]
         }
       }
@@ -54,16 +54,16 @@
       "sources": {
         "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/french/tf1/arte/live.m3u8": {
           "url": "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/french/tf1/arte/live.m3u8",
-          "checked_at": "2026-11-05T19:24:02.483216+00:00",
-          "failure_streak": 1,
-          "playback_passed": false,
+          "checked_at": "2026-12-03T06:29:20.780939+00:00",
+          "failure_streak": 0,
+          "playback_passed": true,
           "quality_passed": true,
           "details": [
             "1:h264/aac 1280x720, moving",
             "2:h264/aac 1280x720, moving",
             "3:h264/aac 1280x720, moving",
-            "sustained:buffering_18.0s; media=60.0s; wall=78.0s; lag=18.0s; freezes=2/4.8s/max2.4s; errors=0",
-            "apple:apple_ok; startup=2.2s; observed=60.2s; advancing=60.2s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
+            "sustained:buffering_22.4s; media=60.0s; wall=82.4s; lag=22.4s; freezes=0/0.0s/max0.0s; errors=0",
+            "apple:apple_ok; startup=2.3s; observed=60.1s; advancing=60.1s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
           ]
         }
       }
@@ -72,7 +72,7 @@
       "sources": {
         "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/linear/france/bfmtv/live.m3u8": {
           "url": "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/linear/france/bfmtv/live.m3u8",
-          "checked_at": "2026-11-05T19:24:02.483216+00:00",
+          "checked_at": "2026-12-03T06:29:20.780939+00:00",
           "failure_streak": 0,
           "playback_passed": true,
           "quality_passed": true,
@@ -80,8 +80,8 @@
             "1:h264/aac 960x540, moving",
             "2:h264/aac 960x540, moving",
             "3:h264/aac 960x540, moving",
-            "sustained:sustained_ok; media=60.0s; wall=62.7s; lag=2.7s; freezes=0/0.0s/max0.0s; errors=0",
-            "apple:apple_ok; startup=1.5s; observed=60.1s; advancing=60.1s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
+            "sustained:sustained_ok; media=60.0s; wall=64.4s; lag=4.4s; freezes=1/2.8s/max2.8s; errors=0",
+            "apple:apple_ok; startup=1.5s; observed=60.3s; advancing=60.3s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
           ]
         }
       }
@@ -108,7 +108,7 @@
       "sources": {
         "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/free/elbilad": {
           "url": "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/free/elbilad",
-          "checked_at": "2026-11-05T19:24:02.483216+00:00",
+          "checked_at": "2026-12-03T06:29:20.780939+00:00",
           "failure_streak": 0,
           "playback_passed": true,
           "quality_passed": true,
@@ -116,8 +116,8 @@
             "1:h264/aac 720x576, moving",
             "2:h264/aac 720x576, moving",
             "3:h264/aac 720x576, moving",
-            "sustained:sustained_ok; media=60.0s; wall=64.2s; lag=4.2s; freezes=0/0.0s/max0.0s; errors=0",
-            "apple:apple_ok; startup=1.3s; observed=60.0s; advancing=60.0s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
+            "sustained:buffering_34.0s; media=60.0s; wall=94.0s; lag=34.0s; freezes=0/0.0s/max0.0s; errors=0",
+            "apple:apple_ok; startup=1.6s; observed=60.0s; advancing=60.0s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
           ]
         }
       }
@@ -144,16 +144,16 @@
       "sources": {
         "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/free/ennahar": {
           "url": "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/free/ennahar",
-          "checked_at": "2026-11-05T19:24:02.483216+00:00",
-          "failure_streak": 1,
+          "checked_at": "2026-12-03T06:29:20.780939+00:00",
+          "failure_streak": 2,
           "playback_passed": false,
-          "quality_passed": true,
+          "quality_passed": false,
           "details": [
             "1:h264/aac 1920x1080, moving",
             "2:h264/aac 1920x1080, moving",
-            "3:h264/aac 1920x1080, moving",
-            "sustained:buffering_35.9s; media=60.0s; wall=95.9s; lag=35.9s; freezes=0/0.0s/max0.0s; errors=0",
-            "apple:advance_ratio_0.746,total_stall_15.2s,long_stall_15.2s; startup=2.5s; observed=60.0s; advancing=44.8s/0.746; waiting=15.2s; stalls=1/15.2s/max15.2s; discontinuities=1"
+            "3:ffmpeg_rc196:[tls @ 0x600000168c80] IO error: Operation timed out",
+            "sustained:skipped_after_startup_failure",
+            "apple:skipped_after_startup_failure"
           ]
         }
       }
@@ -162,7 +162,7 @@
       "sources": {
         "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/linear/france/lequipe/live.m3u8": {
           "url": "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/linear/france/lequipe/live.m3u8",
-          "checked_at": "2026-11-05T19:24:02.483216+00:00",
+          "checked_at": "2026-12-03T06:29:20.780939+00:00",
           "failure_streak": 0,
           "playback_passed": true,
           "quality_passed": true,
@@ -170,8 +170,8 @@
             "1:h264/aac 1920x1080, moving",
             "2:h264/aac 1920x1080, moving",
             "3:h264/aac 1920x1080, moving",
-            "sustained:sustained_ok; media=60.0s; wall=68.1s; lag=8.1s; freezes=0/0.0s/max0.0s; errors=0",
-            "apple:apple_ok; startup=1.5s; observed=60.1s; advancing=60.1s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
+            "sustained:sustained_ok; media=60.0s; wall=68.2s; lag=8.2s; freezes=0/0.0s/max0.0s; errors=0",
+            "apple:apple_ok; startup=2.0s; observed=60.1s; advancing=60.1s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
           ]
         }
       }
@@ -180,16 +180,16 @@
       "sources": {
         "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/french/lci/live.m3u8": {
           "url": "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/french/lci/live.m3u8",
-          "checked_at": "2026-11-05T19:24:02.483216+00:00",
-          "failure_streak": 181,
+          "checked_at": "2026-12-03T06:29:20.780939+00:00",
+          "failure_streak": 182,
           "playback_passed": false,
-          "quality_passed": true,
+          "quality_passed": false,
           "details": [
-            "1:h264/aac 1024x576, moving",
+            "1:timeout",
             "2:h264/aac 1024x576, moving",
-            "3:h264/aac 1280x720, moving",
-            "sustained:ffmpeg_rc124,short_media_51.8s,buffering_53.2s; media=51.8s; wall=105.0s; lag=53.2s; freezes=0/0.0s/max0.0s; errors=0",
-            "apple:apple_ok; startup=4.6s; observed=60.3s; advancing=60.3s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
+            "3:h264/aac 1024x576, moving",
+            "sustained:skipped_after_startup_failure",
+            "apple:skipped_after_startup_failure"
           ]
         }
       }
@@ -198,7 +198,7 @@
       "sources": {
         "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/linear/france/rmc-decouverte/live.m3u8": {
           "url": "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/linear/france/rmc-decouverte/live.m3u8",
-          "checked_at": "2026-11-05T19:24:02.483216+00:00",
+          "checked_at": "2026-12-03T06:29:20.780939+00:00",
           "failure_streak": 0,
           "playback_passed": true,
           "quality_passed": true,
@@ -206,8 +206,8 @@
             "1:h264/aac 1920x1080, moving",
             "2:h264/aac 1920x1080, moving",
             "3:h264/aac 1920x1080, moving",
-            "sustained:sustained_ok; media=60.0s; wall=64.5s; lag=4.5s; freezes=0/0.0s/max0.0s; errors=0",
-            "apple:apple_ok; startup=2.0s; observed=60.3s; advancing=60.3s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
+            "sustained:sustained_ok; media=60.0s; wall=62.6s; lag=2.6s; freezes=0/0.0s/max0.0s; errors=0",
+            "apple:apple_ok; startup=1.8s; observed=60.1s; advancing=60.1s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
           ]
         }
       }
@@ -216,16 +216,16 @@
       "sources": {
         "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/linear/france/rmc-story/live.m3u8": {
           "url": "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/linear/france/rmc-story/live.m3u8",
-          "checked_at": "2026-11-05T19:24:02.483216+00:00",
-          "failure_streak": 1,
-          "playback_passed": false,
-          "quality_passed": false,
+          "checked_at": "2026-12-03T06:29:20.780939+00:00",
+          "failure_streak": 0,
+          "playback_passed": true,
+          "quality_passed": true,
           "details": [
-            "1:timeout",
+            "1:h264/aac 1920x1080, moving",
             "2:h264/aac 1920x1080, moving",
             "3:h264/aac 1920x1080, moving",
-            "sustained:skipped_after_startup_failure",
-            "apple:skipped_after_startup_failure"
+            "sustained:sustained_ok; media=60.0s; wall=64.6s; lag=4.6s; freezes=0/0.0s/max0.0s; errors=0",
+            "apple:apple_ok; startup=1.7s; observed=60.4s; advancing=60.4s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
           ]
         }
       }
@@ -234,7 +234,7 @@
       "sources": {
         "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/french/tf1/tf1/live.m3u8": {
           "url": "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/french/tf1/tf1/live.m3u8",
-          "checked_at": "2026-11-05T19:24:02.483216+00:00",
+          "checked_at": "2026-12-03T06:29:20.780939+00:00",
           "failure_streak": 0,
           "playback_passed": true,
           "quality_passed": true,
@@ -242,8 +242,8 @@
             "1:h264/aac 1280x720, moving",
             "2:h264/aac 1280x720, moving",
             "3:h264/aac 1280x720, moving",
-            "sustained:buffering_19.4s; media=60.0s; wall=79.4s; lag=19.4s; freezes=0/0.0s/max0.0s; errors=0",
-            "apple:apple_ok; startup=1.7s; observed=60.0s; advancing=60.0s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
+            "sustained:buffering_25.5s; media=60.0s; wall=85.5s; lag=25.5s; freezes=0/0.0s/max0.0s; errors=0",
+            "apple:apple_ok; startup=1.8s; observed=60.3s; advancing=60.3s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
           ]
         }
       }
@@ -252,16 +252,16 @@
       "sources": {
         "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/french/tf1/tf1-series-films/live.m3u8": {
           "url": "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/french/tf1/tf1-series-films/live.m3u8",
-          "checked_at": "2026-11-05T19:24:02.483216+00:00",
-          "failure_streak": 0,
-          "playback_passed": true,
-          "quality_passed": true,
+          "checked_at": "2026-12-03T06:29:20.780939+00:00",
+          "failure_streak": 1,
+          "playback_passed": false,
+          "quality_passed": false,
           "details": [
             "1:h264/aac 1280x720, moving",
-            "2:h264/aac 1280x720, moving",
+            "2:ffmpeg_rc196:[tls @ 0x600002fc4000] IO error: Operation timed out",
             "3:h264/aac 1280x720, moving",
-            "sustained:buffering_19.2s; media=60.0s; wall=79.2s; lag=19.2s; freezes=0/0.0s/max0.0s; errors=0",
-            "apple:apple_ok; startup=1.6s; observed=60.2s; advancing=60.2s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
+            "sustained:skipped_after_startup_failure",
+            "apple:skipped_after_startup_failure"
           ]
         }
       }
@@ -270,16 +270,16 @@
       "sources": {
         "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/french/tf1/tfx/live.m3u8": {
           "url": "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/french/tf1/tfx/live.m3u8",
-          "checked_at": "2026-11-05T19:24:02.483216+00:00",
-          "failure_streak": 0,
-          "playback_passed": true,
-          "quality_passed": true,
+          "checked_at": "2026-12-03T06:29:20.780939+00:00",
+          "failure_streak": 1,
+          "playback_passed": false,
+          "quality_passed": false,
           "details": [
             "1:h264/aac 1280x720, moving",
-            "2:h264/aac 1280x720, moving",
+            "2:reprobe_failed",
             "3:h264/aac 1280x720, moving",
-            "sustained:buffering_19.7s; media=60.0s; wall=79.7s; lag=19.7s; freezes=0/0.0s/max0.0s; errors=0",
-            "apple:apple_ok; startup=1.3s; observed=60.2s; advancing=60.2s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
+            "sustained:skipped_after_startup_failure",
+            "apple:skipped_after_startup_failure"
           ]
         }
       }
@@ -288,7 +288,7 @@
       "sources": {
         "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/french/tf1/tmc/live.m3u8": {
           "url": "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/french/tf1/tmc/live.m3u8",
-          "checked_at": "2026-11-05T19:24:02.483216+00:00",
+          "checked_at": "2026-12-03T06:29:20.780939+00:00",
           "failure_streak": 0,
           "playback_passed": true,
           "quality_passed": true,
@@ -296,8 +296,8 @@
             "1:h264/aac 1280x720, moving",
             "2:h264/aac 1280x720, moving",
             "3:h264/aac 1280x720, moving",
-            "sustained:buffering_19.2s; media=60.0s; wall=79.2s; lag=19.2s; freezes=0/0.0s/max0.0s; errors=0",
-            "apple:apple_ok; startup=1.3s; observed=60.3s; advancing=60.3s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
+            "sustained:buffering_25.6s; media=60.0s; wall=85.6s; lag=25.6s; freezes=0/0.0s/max0.0s; errors=0",
+            "apple:apple_ok; startup=1.8s; observed=60.3s; advancing=60.3s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
           ]
         }
       }
@@ -306,16 +306,16 @@
       "sources": {
         "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/free/tv1": {
           "url": "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/free/tv1",
-          "checked_at": "2026-11-05T19:24:02.483216+00:00",
-          "failure_streak": 0,
-          "playback_passed": true,
+          "checked_at": "2026-12-03T06:29:20.780939+00:00",
+          "failure_streak": 1,
+          "playback_passed": false,
           "quality_passed": true,
           "details": [
-            "1:h264/aac 1280x720, moving",
-            "2:h264/aac 1280x720, moving",
-            "3:h264/aac 1280x720, moving",
-            "sustained:sustained_ok; media=60.0s; wall=69.0s; lag=9.0s; freezes=0/0.0s/max0.0s; errors=0",
-            "apple:apple_ok; startup=1.4s; observed=60.3s; advancing=60.3s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
+            "1:h264/aac 1920x1080, moving",
+            "2:h264/aac 1920x1080, moving",
+            "3:h264/aac 1920x1080, moving",
+            "sustained:ffmpeg_rc124:[null @ 0x158813d60] Application provided invalid, non monotonically increasing dts to muxer in stre,short_media_40.5s,buffering_64.6s; media=40.5s; wall=105.0s; lag=64.6s; freezes=0/0.0s/max0.0s; errors=0",
+            "apple:player_error:resource unavailable"
           ]
         }
       }
@@ -324,7 +324,7 @@
       "sources": {
         "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/free/tv2": {
           "url": "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/free/tv2",
-          "checked_at": "2026-11-05T19:24:02.483216+00:00",
+          "checked_at": "2026-12-03T06:29:20.780939+00:00",
           "failure_streak": 0,
           "playback_passed": true,
           "quality_passed": true,
@@ -332,8 +332,8 @@
             "1:h264/mp2 1920x1080, moving",
             "2:h264/mp2 1920x1080, moving",
             "3:h264/mp2 1920x1080, moving",
-            "sustained:sustained_ok; media=60.0s; wall=66.1s; lag=6.1s; freezes=0/0.0s/max0.0s; errors=0",
-            "apple:apple_ok; startup=2.8s; observed=60.1s; advancing=60.1s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=0"
+            "sustained:sustained_ok; media=60.0s; wall=62.6s; lag=2.6s; freezes=0/0.0s/max0.0s; errors=0",
+            "apple:apple_ok; startup=3.2s; observed=60.3s; advancing=60.3s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=0"
           ]
         }
       }
@@ -342,16 +342,16 @@
       "sources": {
         "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/free/tv3": {
           "url": "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/free/tv3",
-          "checked_at": "2026-11-05T19:24:02.483216+00:00",
-          "failure_streak": 0,
-          "playback_passed": true,
-          "quality_passed": true,
+          "checked_at": "2026-12-03T06:29:20.780939+00:00",
+          "failure_streak": 1,
+          "playback_passed": false,
+          "quality_passed": false,
           "details": [
-            "1:h264/aac 1920x1080, moving",
-            "2:h264/aac 1920x1080, moving",
-            "3:h264/aac 1920x1080, moving",
-            "sustained:buffering_25.1s; media=60.0s; wall=85.1s; lag=25.1s; freezes=0/0.0s/max0.0s; errors=0",
-            "apple:apple_ok; startup=1.4s; observed=60.2s; advancing=60.2s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
+            "1:http_503",
+            "2:http_503",
+            "3:invalid_video_dimensions_0x0",
+            "sustained:skipped_after_startup_failure",
+            "apple:skipped_after_startup_failure"
           ]
         }
       }
@@ -360,16 +360,30 @@
       "sources": {
         "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/french/cstar/live.m3u8": {
           "url": "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/french/cstar/live.m3u8",
-          "checked_at": "2026-11-05T19:24:02.483216+00:00",
-          "failure_streak": 0,
-          "playback_passed": true,
-          "quality_passed": true,
+          "checked_at": "2026-12-03T06:29:20.780939+00:00",
+          "failure_streak": 1,
+          "playback_passed": false,
+          "quality_passed": false,
           "details": [
-            "1:h264/aac 1280x720, moving",
-            "2:h264/aac 1280x720, moving",
-            "3:h264/aac 1280x720, moving",
-            "sustained:sustained_ok; media=60.0s; wall=73.7s; lag=13.7s; freezes=0/0.0s/max0.0s; errors=0",
-            "apple:apple_ok; startup=1.6s; observed=60.0s; advancing=60.0s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
+            "1:http_502",
+            "2:http_502",
+            "3:http_502",
+            "sustained:skipped_after_startup_failure",
+            "apple:skipped_after_startup_failure"
+          ]
+        },
+        "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cstar-dm.m3u8": {
+          "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cstar-dm.m3u8",
+          "checked_at": "2026-12-03T06:29:20.780939+00:00",
+          "failure_streak": 1,
+          "playback_passed": false,
+          "quality_passed": false,
+          "details": [
+            "1:timeout",
+            "2:timeout",
+            "3:timeout",
+            "sustained:skipped_after_startup_failure",
+            "apple:skipped_after_startup_failure"
           ]
         }
       }
@@ -378,16 +392,30 @@
       "sources": {
         "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/echorouk/news/live.m3u8": {
           "url": "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/echorouk/news/live.m3u8",
-          "checked_at": "2026-11-05T19:24:02.483216+00:00",
-          "failure_streak": 0,
-          "playback_passed": true,
-          "quality_passed": true,
+          "checked_at": "2026-12-03T06:29:20.780939+00:00",
+          "failure_streak": 1,
+          "playback_passed": false,
+          "quality_passed": false,
           "details": [
             "1:h264/aac 1280x720, moving",
             "2:h264/aac 1280x720, moving",
-            "3:h264/aac 1280x720, moving",
-            "sustained:sustained_ok; media=60.0s; wall=63.5s; lag=3.5s; freezes=0/0.0s/max0.0s; errors=0",
-            "apple:apple_ok; startup=3.4s; observed=60.1s; advancing=60.1s/1.000; waiting=0.0s; stalls=0/0.0s/max0.0s; discontinuities=1"
+            "3:ffmpeg_rc8:[in#0 @ 0x143e05e80] Error opening input: Server returned 5XX Server Error reply",
+            "sustained:skipped_after_startup_failure",
+            "apple:skipped_after_startup_failure"
+          ]
+        },
+        "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/free/echorouknews": {
+          "url": "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/free/echorouknews",
+          "checked_at": "2026-12-03T06:29:20.780939+00:00",
+          "failure_streak": 1,
+          "playback_passed": false,
+          "quality_passed": false,
+          "details": [
+            "1:invalid_video_dimensions_0x0",
+            "2:invalid_video_dimensions_0x0",
+            "3:invalid_video_dimensions_0x0",
+            "sustained:skipped_after_startup_failure",
+            "apple:skipped_after_startup_failure"
           ]
         }
       }
