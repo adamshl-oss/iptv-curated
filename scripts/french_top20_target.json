@@ -161,11 +161,11 @@
       "auto_healing": {
         "enabled": true,
         "recovery_allowed": true,
-        "failure_streak": 0,
-        "success_streak": 1,
+        "failure_streak": 1,
+        "success_streak": 0,
         "prior_status": "verified_cloud_resolver",
-        "last_failure": "2026-11-05T03:00:34Z",
-        "last_evidence": "1:no_video_codec; 2:no_video_codec; 3:no_video_codec; sustained:skipped_after_startup_failure; apple:skipped_after_startup_failure",
+        "last_failure": "2026-12-03T06:34:23Z",
+        "last_evidence": "1:h264/aac 1280x720, moving; 2:h264/aac 1280x720, moving; 3:h264/aac 1280x720, moving; sustained:buffering_32.6s; media=60.0s; wall=92.6s; lag=32.6s; freezes=0/0.0s/max0.0s; errors=0; apple:player_error:resource unavailable",
         "prior_reason": "Quarantined after two independent 2026-07-30 playback gates proved the current signed official-CDN token is bound to the resolver IP and returns HTTP 403 to IPTVX, Apple TV, and unrelated cloud clients.",
         "candidate_discovered_at": "2026-10-23T03:27:17Z",
         "candidate_source": "paratv-france",
@@ -206,9 +206,21 @@
       "name": "France 5",
       "tvg_id": "France5.fr",
       "official_url": "https://www.france.tv/france-5/direct.html",
-      "status": "geo_restricted",
-      "reason": "France.tv exposes an SSAI manifest, but its media segments return 403 from the US; a fresh 2026-07-25 extraction again returned a current AES-128 playlist while real decoding failed on the protected media/key request. Free TV's exact France 5 service (203) was also audited: every tested HLS audio/video rendition is SAMPLE-AES/FairPlay encrypted and its player requires account and TV-rights tokens for the license request. Molotov Basic carries the exact channel, but its current public state marks it unavailable from the US; channel APIs require an authenticated session and Molotov confirms its delivery uses DRM. Licensed Swiss provider netplus carries exact France 5, but its HLS origin completes TLS and then returns no HTTP response from the US; Teleboy and Salt likewise require Swiss service/account access. POST Luxembourg's 2026-07-24 catalog and Zattoo Switzerland both carry exact France 5, but POST requires its Internet+TV subscription and decoder before Apple TV access, while Zattoo prohibits Swiss live TV outside Switzerland and blocks hosting/proxy use. ParaTV's freshly regenerated exact wrapper still yielded no decodable media from the US. The current maintained public resolver otherwise offers only an untrusted private-IP restream, and Samsung TV Plus's current French FAST catalog contains no exact France 5.",
-      "publish": false
+      "status": "candidate_cloud_verification",
+      "reason": "Automatically discovered from iptv-org-fr; exact identity and three moving-media gates passed. Awaiting the independent recovery gate.",
+      "publish": false,
+      "stream_url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8",
+      "auto_healing": {
+        "enabled": true,
+        "recovery_allowed": true,
+        "failure_streak": 0,
+        "success_streak": 1,
+        "prior_status": "geo_restricted",
+        "prior_reason": "France.tv exposes an SSAI manifest, but its media segments return 403 from the US; a fresh 2026-07-25 extraction again returned a current AES-128 playlist while real decoding failed on the protected media/key request. Free TV's exact France 5 service (203) was also audited: every tested HLS audio/video rendition is SAMPLE-AES/FairPlay encrypted and its player requires account and TV-rights tokens for the license request. Molotov Basic carries the exact channel, but its current public state marks it unavailable from the US; channel APIs require an authenticated session and Molotov confirms its delivery uses DRM. Licensed Swiss provider netplus carries exact France 5, but its HLS origin completes TLS and then returns no HTTP response from the US; Teleboy and Salt likewise require Swiss service/account access. POST Luxembourg's 2026-07-24 catalog and Zattoo Switzerland both carry exact France 5, but POST requires its Internet+TV subscription and decoder before Apple TV access, while Zattoo prohibits Swiss live TV outside Switzerland and blocks hosting/proxy use. ParaTV's freshly regenerated exact wrapper still yielded no decodable media from the US. The current maintained public resolver otherwise offers only an untrusted private-IP restream, and Samsung TV Plus's current French FAST catalog contains no exact France 5.",
+        "candidate_discovered_at": "2026-12-03T06:20:00Z",
+        "candidate_source": "iptv-org-fr",
+        "candidate_evidence": "1:h264/aac 1920x1080, moving; 2:h264/aac 1920x1080, moving; 3:h264/aac 1920x1080, moving"
+      }
     },
     {
       "rank": 6,
@@ -282,11 +294,11 @@
       "auto_healing": {
         "enabled": true,
         "recovery_allowed": true,
-        "failure_streak": 0,
-        "success_streak": 1,
+        "failure_streak": 1,
+        "success_streak": 0,
         "prior_status": "verified_cloud_resolver",
-        "last_failure": "2026-11-05T03:00:34Z",
-        "last_evidence": "1:no_video_codec; 2:no_video_codec; 3:no_video_codec; sustained:skipped_after_startup_failure; apple:skipped_after_startup_failure",
+        "last_failure": "2026-12-03T06:34:23Z",
+        "last_evidence": "1:h264/aac 1280x720, moving; 2:h264/aac 1280x720, moving; 3:reprobe_failed; sustained:skipped_after_startup_failure; apple:skipped_after_startup_failure",
         "prior_reason": "Quarantined after two independent 2026-07-30 playback gates proved the current signed official-CDN token is bound to the resolver IP and returns HTTP 403 to IPTVX, Apple TV, and unrelated cloud clients.",
         "candidate_discovered_at": "2026-10-12T12:55:31Z",
         "candidate_source": "paratv-france",
@@ -366,12 +378,12 @@
       "auto_healing": {
         "enabled": true,
         "recovery_allowed": true,
-        "failure_streak": 0,
-        "success_streak": 1,
+        "failure_streak": 1,
+        "success_streak": 0,
         "prior_status": "verified_cloud_resolver",
         "prior_reason": "Permanent request-time cloud resolver for the exact TFX service, independently verified by moving H.264/AAC media, current TFX branding, and matching current programming.",
-        "last_failure": "2026-11-05T03:00:34Z",
-        "last_evidence": "1:no_video_codec; 2:no_video_codec; 3:no_video_codec; sustained:skipped_after_startup_failure; apple:skipped_after_startup_failure",
+        "last_failure": "2026-12-03T06:34:23Z",
+        "last_evidence": "1:http_502; 2:http_502; 3:http_502; sustained:skipped_after_startup_failure; apple:skipped_after_startup_failure",
         "last_recovery": "2026-11-05T06:52:45Z"
       }
     },
@@ -512,7 +524,7 @@
       "auto_healing": {
         "enabled": true,
         "recovery_allowed": true,
-        "failure_streak": 1,
+        "failure_streak": 2,
         "success_streak": 0,
         "prior_status": "geo_restricted",
         "prior_reason": "CStar's official Dailymotion live x5gv5v0 is explicitly geo-restricted outside its licensed territories; a fresh 2026-07-25 extraction was again refused by the owner's territory policy. Free TV's exact CStar service (678) was also audited, but every tested HLS audio/video rendition is SAMPLE-AES/FairPlay encrypted and its player requires account and TV-rights tokens for the license request. Molotov Basic carries the exact channel, but its current public state marks it unavailable from the US; channel APIs require an authenticated session and Molotov confirms its delivery uses DRM. POST Luxembourg's 2026-07-24 base package and Zattoo Switzerland carry exact CStar, but POST requires its Internet+TV subscription and decoder, while Zattoo prohibits Swiss live TV outside Switzerland and blocks hosting/proxy use. Licensed Swiss provider netplus carries exact CStar, but its HLS origin completes TLS and then returns no HTTP response from the US; Teleboy and Salt likewise require Swiss service/account access. ParaTV's newly refreshed signed Dailymotion wrapper passed three 12-second H.264/AAC decodes and showed exact CStar branding from the US, but the token is sourced from an owner-permitted territory and would circumvent Dailymotion's explicit US restriction, so it was intentionally not published. Other maintained resolvers offer only private-IP restreams, and Samsung TV Plus's current French FAST catalog contains no exact CStar. The previously published signed Dailymotion rendition expired and was removed rather than left as a dead channel.",
@@ -521,7 +533,7 @@
         "candidate_evidence": "1:h264/aac 1920x1080, moving; 2:h264/aac 1920x1080, moving; 3:h264/aac 1920x1080, moving",
         "last_candidate_url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cstar-dm.m3u8",
         "last_recovery": "2026-10-27T02:52:55Z",
-        "last_failure": "2026-12-03T06:03:53Z",
+        "last_failure": "2026-12-03T06:34:23Z",
         "last_evidence": "1:http_502; 2:http_502; 3:http_502; sustained:skipped_after_startup_failure; apple:skipped_after_startup_failure"
       }
     },
