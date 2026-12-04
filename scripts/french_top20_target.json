@@ -241,9 +241,9 @@
       "tvg_id": "CNews.fr",
       "logo": "https://i.imgur.com/sSNhk2g.png",
       "official_url": "https://www.cnews.fr/le-direct",
-      "status": "quarantined_automated",
-      "reason": "Automatically quarantined after repeated configured playback gate failures: 1:http_502; 2:http_502; 3:http_502; sustained:skipped_after_startup_failure; apple:skipped_after_startup_failure",
-      "stream_url": "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/french/cnews/live.m3u8",
+      "status": "candidate_cloud_verification",
+      "reason": "Automatically discovered from github:iptv-org/iptv; exact identity and three moving-media gates passed. Awaiting the independent recovery gate.",
+      "stream_url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3u8",
       "refresh_wrapper": "streams/cnews.m3u8",
       "resolver": {
         "type": "yt_dlp",
@@ -254,7 +254,7 @@
       "publish": false,
       "auto_healing": {
         "enabled": true,
-        "failure_streak": 3,
+        "failure_streak": 0,
         "success_streak": 0,
         "last_failure": "2026-10-14T22:02:51Z",
         "last_evidence": "1:http_502; 2:http_502; 3:http_502; sustained:skipped_after_startup_failure; apple:skipped_after_startup_failure",
@@ -262,9 +262,9 @@
         "prior_status": "verified_dynamic_apple_relay",
         "prior_reason": "Exact official CNEWS Dailymotion live behind request-time cloud failover. The route races independent maintained resolvers, trims the event manifest to a live window, proxies media through stable Apple-player URLs, and temporarily accepts the broadcaster's globally available 288p rendition until its protected HD delivery is again usable outside France.",
         "last_recovery": "2026-10-09T05:34:37Z",
-        "candidate_discovered_at": "2026-10-08T01:37:21Z",
+        "candidate_discovered_at": "2026-12-04T05:50:13Z",
         "candidate_source": "github:iptv-org/iptv",
-        "candidate_evidence": "1:h264/aac 1920x1080, moving; 2:h264/aac 1920x1080, moving; 3:h264/aac 1920x1080, moving",
+        "candidate_evidence": "1:h264/aac 1280x720, moving; 2:h264/aac 1280x720, moving; 3:h264/aac 1280x720, moving",
         "last_candidate_url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8"
       }
     },
@@ -348,9 +348,21 @@
       "name": "W9",
       "tvg_id": "W9.fr",
       "official_url": "https://www.m6.fr/w9/direct",
-      "status": "drm_protected",
-      "reason": "M6+ and Free TV's exact W9 service (373) both deliver protected playback. A fresh 2026-07-25 audit of the exact official 6cloud source surfaced by the maintained public resolver found its clear HLS path now returns CloudFront 403; the still-readable official HLS master declares SAMPLE-AES with com.apple.streamingkeydelivery/FairPlay, and the account-independent M6+ middleware live call returns an empty result. Free TV's current master is public, but every tested audio/video rendition is likewise SAMPLE-AES/FairPlay encrypted and the player requires account and TV-rights tokens for its license request. Molotov distributes W9 only in paid offers; its current US-facing page marks the channel unavailable, its API requires authentication, and Molotov confirms its delivery uses DRM. POST Luxembourg's 2026-07-24 base package carries exact W9 but requires a POST Internet+TV subscription and decoder before Apple TV access. Zattoo and netplus carry W9 Suisse/W9 CH rather than the exact French feed. ParaTV's stale clear W9 wrapper yielded no decodable media. Samsung TV Plus's current French FAST catalog contains no exact W9. An ordinary IPTVX M3U entry cannot decode these sources.",
-      "publish": false
+      "status": "candidate_cloud_verification",
+      "reason": "Automatically discovered from iptv-org-fr; exact identity and three moving-media gates passed. Awaiting the independent recovery gate.",
+      "publish": false,
+      "stream_url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8",
+      "auto_healing": {
+        "enabled": true,
+        "recovery_allowed": true,
+        "failure_streak": 0,
+        "success_streak": 1,
+        "prior_status": "drm_protected",
+        "prior_reason": "M6+ and Free TV's exact W9 service (373) both deliver protected playback. A fresh 2026-07-25 audit of the exact official 6cloud source surfaced by the maintained public resolver found its clear HLS path now returns CloudFront 403; the still-readable official HLS master declares SAMPLE-AES with com.apple.streamingkeydelivery/FairPlay, and the account-independent M6+ middleware live call returns an empty result. Free TV's current master is public, but every tested audio/video rendition is likewise SAMPLE-AES/FairPlay encrypted and the player requires account and TV-rights tokens for its license request. Molotov distributes W9 only in paid offers; its current US-facing page marks the channel unavailable, its API requires authentication, and Molotov confirms its delivery uses DRM. POST Luxembourg's 2026-07-24 base package carries exact W9 but requires a POST Internet+TV subscription and decoder before Apple TV access. Zattoo and netplus carry W9 Suisse/W9 CH rather than the exact French feed. ParaTV's stale clear W9 wrapper yielded no decodable media. Samsung TV Plus's current French FAST catalog contains no exact W9. An ordinary IPTVX M3U entry cannot decode these sources.",
+        "candidate_discovered_at": "2026-12-04T05:50:13Z",
+        "candidate_source": "iptv-org-fr",
+        "candidate_evidence": "1:h264/aac 1920x1080, moving; 2:h264/aac 1920x1080, moving; 3:h264/aac 1920x1080, moving"
+      }
     },
     {
       "rank": 11,
