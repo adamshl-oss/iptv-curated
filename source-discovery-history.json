@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-08-07T15:53:53Z",
-  "updated_at": "2026-12-06T19:24:04Z",
-  "run_count": 2599,
+  "updated_at": "2026-12-06T20:10:17Z",
+  "run_count": 2600,
   "targets": {
     "france::TF1": {
       "families": {
@@ -9240,9 +9240,9 @@
           "qualified": false
         },
         "official:assets": {
-          "attempts": 28,
-          "last_attempted_at": "2026-11-02T21:32:43Z",
-          "next_eligible_at": "2026-11-05T21:32:43Z",
+          "attempts": 29,
+          "last_attempted_at": "2026-12-06T20:10:17Z",
+          "next_eligible_at": "2026-12-09T20:10:17Z",
           "outcome": "none",
           "candidates_found": 0,
           "new_candidates": 0,
@@ -9571,7 +9571,7 @@
           "last_outcome": "rejected_policy"
         }
       },
-      "last_task_at": "2026-12-06T19:24:04Z"
+      "last_task_at": "2026-12-06T20:10:17Z"
     },
     "algeria::El Hayat TV": {
       "families": {
@@ -11897,85 +11897,6 @@
     }
   },
   "runs": [
-    {
-      "at": "2026-10-30T07:05:33Z",
-      "wide": false,
-      "tasks": [
-        {
-          "country": "france",
-          "target": "CNEWS",
-          "family": "catalog:paratv-canalplus",
-          "candidates_found": 2,
-          "new_candidates": 0,
-          "qualified": false,
-          "next_eligible_at": "2026-10-31T07:05:33Z"
-        },
-        {
-          "country": "france",
-          "target": "Gulli",
-          "family": "catalog:paratv-francetv",
-          "candidates_found": 0,
-          "new_candidates": 0,
-          "qualified": false,
-          "next_eligible_at": "2026-10-31T07:05:33Z"
-        },
-        {
-          "country": "france",
-          "target": "6ter",
-          "family": "catalog:free-tv",
-          "candidates_found": 1,
-          "new_candidates": 0,
-          "qualified": false,
-          "next_eligible_at": "2026-10-31T07:05:33Z"
-        },
-        {
-          "country": "france",
-          "target": "France 3",
-          "family": "catalog:schumijo-fr",
-          "candidates_found": 1,
-          "new_candidates": 0,
-          "qualified": false,
-          "next_eligible_at": "2026-10-31T07:05:33Z"
-        }
-      ],
-      "deferred_targets": [
-        {
-          "country": "france",
-          "target": "France 2",
-          "next_eligible_at": "2026-10-31T01:10:58Z"
-        },
-        {
-          "country": "france",
-          "target": "M6",
-          "next_eligible_at": "2026-10-31T01:43:54Z"
-        },
-        {
-          "country": "france",
-          "target": "France 5",
-          "next_eligible_at": "2026-10-31T01:43:54Z"
-        },
-        {
-          "country": "france",
-          "target": "W9",
-          "next_eligible_at": "2026-10-31T01:10:58Z"
-        },
-        {
-          "country": "france",
-          "target": "Canal+",
-          "next_eligible_at": "2026-10-31T01:10:58Z"
-        },
-        {
-          "country": "algeria",
-          "target": "Samira TV",
-          "next_eligible_at": "2026-10-31T01:43:54Z"
-        },
-        {
-          "country": "algeria",
-          "target": "El Heddaf TV",
-          "next_eligible_at": "2026-10-31T01:43:54Z"
-        }
-      ]
-    },
     {
       "at": "2026-10-30T07:49:06Z",
       "wide": false,
@@ -39775,6 +39696,98 @@
           "country": "algeria",
           "target": "Echorouk News",
           "next_eligible_at": "2026-12-07T10:10:39Z"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-06T20:10:17Z",
+      "wide": false,
+      "tasks": [
+        {
+          "country": "algeria",
+          "target": "El Bilad TV",
+          "family": "official:assets",
+          "candidates_found": 0,
+          "new_candidates": 0,
+          "qualified": false,
+          "next_eligible_at": "2026-12-09T20:10:17Z"
+        }
+      ],
+      "deferred_targets": [
+        {
+          "country": "france",
+          "target": "France 2",
+          "next_eligible_at": "2026-12-07T00:27:13Z"
+        },
+        {
+          "country": "france",
+          "target": "France 3",
+          "next_eligible_at": "2026-12-07T00:47:57Z"
+        },
+        {
+          "country": "france",
+          "target": "M6",
+          "next_eligible_at": "2026-12-07T00:27:13Z"
+        },
+        {
+          "country": "france",
+          "target": "France 5",
+          "next_eligible_at": "2026-12-07T00:27:13Z"
+        },
+        {
+          "country": "france",
+          "target": "CNEWS",
+          "next_eligible_at": "2026-12-07T00:27:13Z"
+        },
+        {
+          "country": "france",
+          "target": "W9",
+          "next_eligible_at": "2026-12-07T00:27:13Z"
+        },
+        {
+          "country": "france",
+          "target": "6ter",
+          "next_eligible_at": "2026-12-07T00:27:13Z"
+        },
+        {
+          "country": "france",
+          "target": "Canal+",
+          "next_eligible_at": "2026-12-07T00:27:13Z"
+        },
+        {
+          "country": "france",
+          "target": "CStar",
+          "next_eligible_at": "2026-12-07T02:18:13Z"
+        },
+        {
+          "country": "france",
+          "target": "Gulli",
+          "next_eligible_at": "2026-12-07T00:47:57Z"
+        },
+        {
+          "country": "algeria",
+          "target": "Samira TV",
+          "next_eligible_at": "2026-12-07T12:56:13Z"
+        },
+        {
+          "country": "algeria",
+          "target": "Echorouk TV",
+          "next_eligible_at": "2026-12-06T21:57:12Z"
+        },
+        {
+          "country": "algeria",
+          "target": "El Heddaf TV",
+          "next_eligible_at": "2026-12-07T00:27:13Z"
+        },
+        {
+          "country": "algeria",
+          "target": "TV1 / Programme National",
+          "next_eligible_at": "2026-12-07T10:10:39Z"
+        },
+        {
+          "country": "algeria",
+          "target": "TV3 / A3",
+          "next_eligible_at": "2026-12-07T11:55:22Z"
         }
       ]
     }
