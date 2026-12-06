@@ -376,16 +376,16 @@
       "publish": true,
       "auto_healing": {
         "enabled": true,
-        "failure_streak": 1,
+        "failure_streak": 0,
         "success_streak": 0,
         "last_failure": "2026-12-06T19:23:01Z",
         "last_evidence": "1:h264/aac 1024x576, moving; 2:no_audio_codec; 3:h264/aac 1024x576, moving; sustained:skipped_after_startup_failure; apple:skipped_after_startup_failure",
         "recovery_allowed": true,
         "prior_status": "verified_cloud_apple_relay",
         "prior_reason": "The always-on relay converts TF1's current official non-DRM CDN delivery into short, stable Apple-player URLs. Three public 576p H.264/AAC decode gates, a continuous 45-second cloud decode, a current LCI-branded frame, and sustained changing video in both IPTVX preview and full-player modes passed without the former 10–15-second stall.",
-        "last_recovery": "2026-10-22T17:52:11Z",
-        "candidate_discovered_at": "2026-10-22T15:10:50Z",
-        "candidate_source": "paratv-france",
+        "last_recovery": "2026-12-06T19:30:30Z",
+        "candidate_discovered_at": "2026-12-06T19:25:19Z",
+        "candidate_source": "schumijo-fr",
         "candidate_evidence": "1:h264/aac 1280x720, moving; 2:h264/aac 1280x720, moving; 3:h264/aac 1280x720, moving",
         "last_candidate_url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/Woe1DkVucQrO/vt2S3NCJtyYghHeb.m3u8"
       }
