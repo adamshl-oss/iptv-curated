@@ -247,10 +247,10 @@
       "publish": true,
       "auto_healing": {
         "enabled": true,
-        "failure_streak": 1,
+        "failure_streak": 2,
         "success_streak": 0,
-        "last_failure": "2026-12-11T04:19:07Z",
-        "last_evidence": "1:h264/aac 1280x720, moving; 2:h264/aac 1280x720, moving; 3:h264/aac 1280x720, moving; sustained:sustained_ok; media=60.0s; wall=74.9s; lag=14.9s; freezes=0/0.0s/max0.0s; errors=0; apple:advance_ratio_0.463,total_stall_32.3s,long_stall_32.3s; startup=1.3s; observed=60.1s; advancing=27.8s/0.463; waiting=0.0s; stalls=1/32.3s/max32.3s; discontinuities=2",
+        "last_failure": "2026-12-11T05:56:43Z",
+        "last_evidence": "1:h264/aac 1920x1080, moving; 2:invalid_video_dimensions_0x0; 3:invalid_video_dimensions_0x0; sustained:skipped_after_startup_failure; apple:skipped_after_startup_failure",
         "recovery_allowed": true,
         "prior_status": "verified_cloud",
         "prior_reason": "Exact EPTV flagship service retained from the verified lineup behind an always-on public endpoint.",
@@ -271,10 +271,10 @@
       "publish": true,
       "auto_healing": {
         "enabled": true,
-        "failure_streak": 0,
+        "failure_streak": 1,
         "success_streak": 0,
-        "last_failure": "2026-12-09T06:04:12Z",
-        "last_evidence": "1:http_503; 2:http_503; 3:http_503; sustained:skipped_after_startup_failure; apple:skipped_after_startup_failure",
+        "last_failure": "2026-12-11T05:56:43Z",
+        "last_evidence": "1:h264/aac 1920x1080, moving; 2:h264/aac 1920x1080, moving; 3:h264/aac 1920x1080, moving; sustained:sustained_ok; media=60.0s; wall=73.5s; lag=13.5s; freezes=0/0.0s/max0.0s; errors=0; apple:advance_ratio_0.825,total_stall_10.5s,long_stall_10.5s; startup=1.2s; observed=60.1s; advancing=49.5s/0.825; waiting=10.5s; stalls=1/10.5s/max10.5s; discontinuities=1",
         "recovery_allowed": true,
         "prior_status": "verified_cloud",
         "prior_reason": "Exact EPTV service retained from the verified lineup behind an always-on public endpoint.",
@@ -389,11 +389,11 @@
       "auto_healing": {
         "enabled": true,
         "recovery_allowed": true,
-        "failure_streak": 0,
-        "success_streak": 1,
-        "last_evidence": "1:reprobe_failed; 2:http_502; 3:http_502; sustained:skipped_after_startup_failure; apple:skipped_after_startup_failure",
+        "failure_streak": 1,
+        "success_streak": 0,
+        "last_evidence": "1:ffmpeg_rc8:[in#0 @ 0x132e05f20] Error opening input: Server returned 5XX Server Error reply; 2:http_502; 3:no_video_codec; sustained:skipped_after_startup_failure; apple:skipped_after_startup_failure",
         "last_recovery": "2026-12-11T04:19:07Z",
-        "last_failure": "2026-12-10T04:20:14Z",
+        "last_failure": "2026-12-11T05:56:43Z",
         "prior_status": "verified_dynamic_apple_relay",
         "prior_reason": "Exact first-party Echorouk News player resolved dynamically through its public challenge/sign flow and proxied through stable Apple-player URLs. The public 720p route passed three moving H.264/AAC decodes, a continuous 60-second transport gate, current NEWS branding/ticker inspection, and 60 seconds of native AVPlayer playback with no stalls."
       }
