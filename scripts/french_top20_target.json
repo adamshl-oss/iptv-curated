@@ -201,18 +201,42 @@
       "name": "France 3",
       "tvg_id": "France3.fr",
       "official_url": "https://www.france.tv/france-3/direct.html",
-      "status": "geo_restricted",
-      "reason": "France.tv exposes an SSAI manifest, but its media segments return 403 from the US; a fresh 2026-07-25 extraction again returned a current AES-128 playlist while real decoding failed on the protected media/key request. Free TV's exact France 3 service (202) was also audited: every tested HLS audio/video rendition is SAMPLE-AES/FairPlay encrypted and its player requires account and TV-rights tokens for the license request. Molotov Basic carries the exact channel, but its current public state marks it unavailable from the US; channel APIs require an authenticated session and Molotov confirms its delivery uses DRM. Licensed Swiss provider netplus carries exact France 3, but its HLS origin completes TLS and then returns no HTTP response from the US; Teleboy and Salt likewise require Swiss service/account access. POST Luxembourg's 2026-07-24 catalog and Zattoo Switzerland both carry exact France 3, but POST requires its Internet+TV subscription and decoder before Apple TV access, while Zattoo prohibits Swiss live TV outside Switzerland and blocks hosting/proxy use. ParaTV's freshly regenerated exact wrapper still yielded no decodable media from the US. The current maintained public resolver otherwise offers only a private-IP UDP source, and Samsung TV Plus's current French FAST catalog contains no exact France 3.",
-      "publish": false
+      "status": "candidate_cloud_verification",
+      "reason": "Automatically discovered from github:iptv-org/iptv; exact identity and three moving-media gates passed. Awaiting the independent recovery gate.",
+      "publish": false,
+      "stream_url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8",
+      "auto_healing": {
+        "enabled": true,
+        "recovery_allowed": true,
+        "failure_streak": 0,
+        "success_streak": 1,
+        "prior_status": "geo_restricted",
+        "prior_reason": "France.tv exposes an SSAI manifest, but its media segments return 403 from the US; a fresh 2026-07-25 extraction again returned a current AES-128 playlist while real decoding failed on the protected media/key request. Free TV's exact France 3 service (202) was also audited: every tested HLS audio/video rendition is SAMPLE-AES/FairPlay encrypted and its player requires account and TV-rights tokens for the license request. Molotov Basic carries the exact channel, but its current public state marks it unavailable from the US; channel APIs require an authenticated session and Molotov confirms its delivery uses DRM. Licensed Swiss provider netplus carries exact France 3, but its HLS origin completes TLS and then returns no HTTP response from the US; Teleboy and Salt likewise require Swiss service/account access. POST Luxembourg's 2026-07-24 catalog and Zattoo Switzerland both carry exact France 3, but POST requires its Internet+TV subscription and decoder before Apple TV access, while Zattoo prohibits Swiss live TV outside Switzerland and blocks hosting/proxy use. ParaTV's freshly regenerated exact wrapper still yielded no decodable media from the US. The current maintained public resolver otherwise offers only a private-IP UDP source, and Samsung TV Plus's current French FAST catalog contains no exact France 3.",
+        "candidate_discovered_at": "2026-12-12T13:39:26Z",
+        "candidate_source": "github:iptv-org/iptv",
+        "candidate_evidence": "1:h264/aac 1920x1080, moving; 2:h264/aac 1920x1080, moving; 3:h264/aac 1920x1080, moving"
+      }
     },
     {
       "rank": 4,
       "name": "M6",
       "tvg_id": "M6.fr",
       "official_url": "https://www.m6.fr/m6/direct",
-      "status": "drm_protected",
-      "reason": "M6+ and Free TV's exact M6 service (613) both deliver protected playback. A fresh 2026-07-25 audit found M6's former clear official HLS path now returns CloudFront 403; the still-readable official HLS master declares SAMPLE-AES with com.apple.streamingkeydelivery/FairPlay, and the account-independent M6+ middleware live call returns an empty result. Free TV's current master is public, but every tested audio/video rendition is likewise SAMPLE-AES/FairPlay encrypted and the player requires account and TV-rights tokens for its license request. Molotov distributes M6 only in paid offers; its current US-facing page marks the channel unavailable, its API requires authentication, and Molotov confirms its delivery uses DRM. POST Luxembourg's 2026-07-24 base package carries exact M6 but requires a POST Internet+TV subscription and decoder before Apple TV access. Zattoo and netplus carry M6 Suisse/M6 CH rather than the exact French feed. ParaTV's stale clear M6 wrapper yielded no decodable media, while other current maintained resolvers offer only private-IP restreams. Samsung TV Plus's current French FAST catalog contains no exact M6. An ordinary IPTVX M3U entry cannot decode these sources.",
-      "publish": false
+      "status": "candidate_cloud_verification",
+      "reason": "Automatically discovered from github:iptv-org/iptv; exact identity and three moving-media gates passed. Awaiting the independent recovery gate.",
+      "publish": false,
+      "stream_url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8",
+      "auto_healing": {
+        "enabled": true,
+        "recovery_allowed": true,
+        "failure_streak": 0,
+        "success_streak": 1,
+        "prior_status": "drm_protected",
+        "prior_reason": "M6+ and Free TV's exact M6 service (613) both deliver protected playback. A fresh 2026-07-25 audit found M6's former clear official HLS path now returns CloudFront 403; the still-readable official HLS master declares SAMPLE-AES with com.apple.streamingkeydelivery/FairPlay, and the account-independent M6+ middleware live call returns an empty result. Free TV's current master is public, but every tested audio/video rendition is likewise SAMPLE-AES/FairPlay encrypted and the player requires account and TV-rights tokens for its license request. Molotov distributes M6 only in paid offers; its current US-facing page marks the channel unavailable, its API requires authentication, and Molotov confirms its delivery uses DRM. POST Luxembourg's 2026-07-24 base package carries exact M6 but requires a POST Internet+TV subscription and decoder before Apple TV access. Zattoo and netplus carry M6 Suisse/M6 CH rather than the exact French feed. ParaTV's stale clear M6 wrapper yielded no decodable media, while other current maintained resolvers offer only private-IP restreams. Samsung TV Plus's current French FAST catalog contains no exact M6. An ordinary IPTVX M3U entry cannot decode these sources.",
+        "candidate_discovered_at": "2026-12-12T13:39:26Z",
+        "candidate_source": "github:iptv-org/iptv",
+        "candidate_evidence": "1:h264/aac 1920x1080, moving; 2:h264/aac 1920x1080, moving; 3:h264/aac 1920x1080, moving"
+      }
     },
     {
       "rank": 5,
@@ -417,9 +441,21 @@
       "name": "6ter",
       "tvg_id": "6ter.fr",
       "official_url": "https://www.m6.fr/6ter/direct",
-      "status": "drm_protected",
-      "reason": "M6+ and Free TV's exact 6ter service (995) both deliver protected playback. A fresh 2026-07-25 audit found 6ter's potential clear official HLS path returns CloudFront 403; the still-readable official HLS master declares SAMPLE-AES with com.apple.streamingkeydelivery/FairPlay, and the account-independent M6+ middleware live call returns an empty result. Free TV's current master is public, but every tested audio/video rendition is likewise SAMPLE-AES/FairPlay encrypted and the player requires account and TV-rights tokens for its license request. Molotov distributes 6ter only in paid offers; its current US-facing page marks the channel unavailable, its API requires authentication, and Molotov confirms its delivery uses DRM. POST Luxembourg carries exact 6ter only in its Entertain Me add-on and still requires a POST Internet+TV subscription and decoder. Zattoo Switzerland carries exact 6ter in its free package, but live TV is unavailable outside Switzerland and hosting/proxy use is blocked; netplus carries the inexact 6Ter CH. The maintained public resolver otherwise offers only a private-IP restream, and Samsung TV Plus's current French FAST catalog contains no exact 6ter. An ordinary IPTVX M3U entry cannot decode these sources.",
-      "publish": false
+      "status": "candidate_cloud_verification",
+      "reason": "Automatically discovered from github:iptv-org/iptv; exact identity and three moving-media gates passed. Awaiting the independent recovery gate.",
+      "publish": false,
+      "stream_url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8",
+      "auto_healing": {
+        "enabled": true,
+        "recovery_allowed": true,
+        "failure_streak": 0,
+        "success_streak": 1,
+        "prior_status": "drm_protected",
+        "prior_reason": "M6+ and Free TV's exact 6ter service (995) both deliver protected playback. A fresh 2026-07-25 audit found 6ter's potential clear official HLS path returns CloudFront 403; the still-readable official HLS master declares SAMPLE-AES with com.apple.streamingkeydelivery/FairPlay, and the account-independent M6+ middleware live call returns an empty result. Free TV's current master is public, but every tested audio/video rendition is likewise SAMPLE-AES/FairPlay encrypted and the player requires account and TV-rights tokens for its license request. Molotov distributes 6ter only in paid offers; its current US-facing page marks the channel unavailable, its API requires authentication, and Molotov confirms its delivery uses DRM. POST Luxembourg carries exact 6ter only in its Entertain Me add-on and still requires a POST Internet+TV subscription and decoder. Zattoo Switzerland carries exact 6ter in its free package, but live TV is unavailable outside Switzerland and hosting/proxy use is blocked; netplus carries the inexact 6Ter CH. The maintained public resolver otherwise offers only a private-IP restream, and Samsung TV Plus's current French FAST catalog contains no exact 6ter. An ordinary IPTVX M3U entry cannot decode these sources.",
+        "candidate_discovered_at": "2026-12-12T13:39:26Z",
+        "candidate_source": "github:iptv-org/iptv",
+        "candidate_evidence": "1:h264/aac 1280x720, moving; 2:h264/aac 1280x720, moving; 3:h264/aac 1280x720, moving"
+      }
     },
     {
       "rank": 12,
@@ -579,9 +615,21 @@
       "name": "Gulli",
       "tvg_id": "Gulli.fr",
       "official_url": "https://www.m6.fr/gulli/direct",
-      "status": "drm_protected",
-      "reason": "Fresh official-page audit on 2026-09-07 found Gulli's exact current 720p M6+ HLS master (6play-gulli/cmaf_fp00/hls-short-hd720.m3u8), but three independent reads each declared SAMPLE-AES with com.apple.streamingkeydelivery and an skd:// FairPlay key. This is legitimate protected app playback, not a portable non-DRM M3U source for IPTVX; no bypass or substitute was published.",
-      "publish": false
+      "status": "candidate_cloud_verification",
+      "reason": "Automatically discovered from github:iptv-org/iptv; exact identity and three moving-media gates passed. Awaiting the independent recovery gate.",
+      "publish": false,
+      "stream_url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/gulli/live.livx/playlist.m3u8",
+      "auto_healing": {
+        "enabled": true,
+        "recovery_allowed": true,
+        "failure_streak": 0,
+        "success_streak": 1,
+        "prior_status": "drm_protected",
+        "prior_reason": "Fresh official-page audit on 2026-09-07 found Gulli's exact current 720p M6+ HLS master (6play-gulli/cmaf_fp00/hls-short-hd720.m3u8), but three independent reads each declared SAMPLE-AES with com.apple.streamingkeydelivery and an skd:// FairPlay key. This is legitimate protected app playback, not a portable non-DRM M3U source for IPTVX; no bypass or substitute was published.",
+        "candidate_discovered_at": "2026-12-12T13:39:26Z",
+        "candidate_source": "github:iptv-org/iptv",
+        "candidate_evidence": "1:h264/aac 1280x720, moving; 2:h264/aac 1280x720, moving; 3:h264/aac 1280x720, moving"
+      }
     }
   ]
 }

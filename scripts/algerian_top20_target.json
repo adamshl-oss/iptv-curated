@@ -130,13 +130,12 @@
     "quarantine_after_failed_gates": 3,
     "recover_after_successful_gates": 1,
     "attempts_per_gate": 3,
-    "published_count": 7,
+    "published_count": 8,
     "required_count": 10,
     "coverage_state": "degraded",
     "missing_targets": [
       "Samira TV",
-      "El Heddaf TV",
-      "TV3 / A3"
+      "El Heddaf TV"
     ],
     "sustained_playback_seconds": 60,
     "maximum_wall_lag_seconds": 15.0,
@@ -223,10 +222,10 @@
       "publish": true,
       "auto_healing": {
         "enabled": true,
-        "failure_streak": 0,
+        "failure_streak": 1,
         "success_streak": 0,
-        "last_failure": "2026-12-12T03:27:29Z",
-        "last_evidence": "1:h264/aac 1920x1080, moving; 2:h264/aac 1920x1080, moving; 3:h264/aac 1920x1080, moving; sustained:ffmpeg_rc124,short_media_45.6s,buffering_59.4s; media=45.6s; wall=105.0s; lag=59.4s; freezes=1/4.5s/max4.5s; errors=0; apple:startup_timeout_12.0s:AVPlayerWaitingToMinimizeStallsReason",
+        "last_failure": "2026-12-12T14:04:41Z",
+        "last_evidence": "1:h264/aac 1920x1080, moving; 2:h264/aac 1920x1080, moving; 3:h264/aac 1920x1080, moving; sustained:ffmpeg_rc124,buffering_45.7s; media=59.3s; wall=105.0s; lag=45.7s; freezes=0/0.0s/max0.0s; errors=0; apple:advance_ratio_0.485,total_stall_31.1s,long_stall_31.1s; startup=1.6s; observed=60.3s; advancing=29.2s/0.485; waiting=11.5s; stalls=1/31.1s/max31.1s; discontinuities=1",
         "recovery_allowed": true,
         "prior_status": "verified_cloud",
         "prior_reason": "Exact live channel retained from the verified lineup behind an always-on public endpoint.",
@@ -264,21 +263,21 @@
       "playlist_name": "TV3 / A3 (Cloud Live)",
       "tvg_id": "TV3.dz",
       "official_url": "https://entv.dz/",
-      "status": "quarantined_automated",
-      "reason": "Automatically quarantined after repeated configured playback gate failures: 1:h264/aac 1920x1080, moving; 2:h264/aac 1920x1080, moving; 3:h264/aac 1920x1080, moving; sustained:sustained_ok; media=60.0s; wall=71.9s; lag=11.9s; freezes=0/0.0s/max0.0s; errors=0; apple:advance_ratio_0.496,total_stall_30.3s,long_stall_30.3s; startup=1.6s; observed=60.1s; advancing=29.8s/0.496; waiting=30.3s; stalls=1/30.3s/max30.3s; discontinuities=1",
+      "status": "verified_cloud",
+      "reason": "Exact EPTV service retained from the verified lineup behind an always-on public endpoint.",
       "stream_url": "https://algerian-tv-relay-2026.espiiem.chatgpt.site/api/free/tv3",
       "min_height": 540,
-      "publish": false,
+      "publish": true,
       "auto_healing": {
         "enabled": true,
-        "failure_streak": 3,
-        "success_streak": 0,
+        "failure_streak": 0,
+        "success_streak": 1,
         "last_failure": "2026-12-12T13:02:40Z",
         "last_evidence": "1:h264/aac 1920x1080, moving; 2:h264/aac 1920x1080, moving; 3:h264/aac 1920x1080, moving; sustained:sustained_ok; media=60.0s; wall=71.9s; lag=11.9s; freezes=0/0.0s/max0.0s; errors=0; apple:advance_ratio_0.496,total_stall_30.3s,long_stall_30.3s; startup=1.6s; observed=60.1s; advancing=29.8s/0.496; waiting=30.3s; stalls=1/30.3s/max30.3s; discontinuities=1",
         "recovery_allowed": true,
         "prior_status": "verified_cloud",
         "prior_reason": "Exact EPTV service retained from the verified lineup behind an always-on public endpoint.",
-        "last_recovery": "2026-12-06T21:27:27Z"
+        "last_recovery": "2026-12-12T14:04:41Z"
       }
     },
     {
@@ -343,10 +342,10 @@
       "publish": true,
       "auto_healing": {
         "enabled": true,
-        "failure_streak": 0,
+        "failure_streak": 1,
         "success_streak": 0,
-        "last_failure": "2026-12-09T06:38:37Z",
-        "last_evidence": "1:h264/aac 720x576, moving; 2:h264/aac 720x576, moving; 3:h264/aac 720x576, moving; sustained:ffmpeg_rc124,short_media_51.7s,buffering_53.3s; media=51.7s; wall=105.0s; lag=53.3s; freezes=0/0.0s/max0.0s; errors=0; apple:advance_ratio_0.399,total_stall_36.1s,long_stall_36.1s; startup=1.5s; observed=60.1s; advancing=24.0s/0.399; waiting=36.1s; stalls=1/36.1s/max36.1s; discontinuities=1",
+        "last_failure": "2026-12-12T14:04:41Z",
+        "last_evidence": "1:h264/aac 720x576, moving; 2:h264/aac 720x576, moving; 3:h264/aac 720x576, moving; sustained:sustained_ok; media=60.0s; wall=69.4s; lag=9.4s; freezes=0/0.0s/max0.0s; errors=0; apple:advance_ratio_0.858,total_stall_8.6s,long_stall_8.6s; startup=1.4s; observed=60.2s; advancing=51.6s/0.858; waiting=8.6s; stalls=1/8.6s/max8.6s; discontinuities=1",
         "recovery_allowed": true,
         "prior_status": "verified_cloud",
         "prior_reason": "Exact live channel retained from the verified lineup behind an always-on public endpoint.",
