@@ -216,7 +216,7 @@ def build_guide(playlist: Path, output: Path, keep_icons: bool = True) -> tuple[
 
 
 def validate(output: Path, playlist: Path) -> None:
-    ids = {c["id"] for c in parse_playlist(playlist)}
+    ids = {c["id"] for c in parse_playlist(playlist) if c["id"]}
     with gzip.open(output, "rb") as handle:
         text = handle.read().decode("utf-8", "replace")
     present = set(re.findall(r'<channel id="([^"]+)"', text))
