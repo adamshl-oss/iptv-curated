@@ -224,10 +224,10 @@
       "publish": true,
       "auto_healing": {
         "enabled": true,
-        "failure_streak": 0,
+        "failure_streak": 1,
         "success_streak": 0,
-        "last_failure": "2026-12-13T14:11:23Z",
-        "last_evidence": "1:h264/aac 1920x1080, moving; 2:h264/aac 1920x1080, moving; 3:h264/aac 1920x1080, moving; sustained:buffering_34.7s; media=60.0s; wall=94.7s; lag=34.7s; freezes=0/0.0s/max0.0s; errors=0; apple:advance_ratio_0.810,total_stall_11.4s,long_stall_11.4s; startup=2.9s; observed=60.1s; advancing=48.7s/0.810; waiting=11.4s; stalls=1/11.4s/max11.4s; discontinuities=1",
+        "last_failure": "2026-12-14T00:50:52Z",
+        "last_evidence": "1:h264/aac 1920x1080, moving; 2:h264/aac 1920x1080, moving; 3:h264/aac 1920x1080, moving; sustained:ffmpeg_rc124,buffering_47.1s; media=57.9s; wall=105.0s; lag=47.1s; freezes=1/8.0s/max8.0s; errors=0; apple:advance_ratio_0.509,total_stall_29.5s,long_stall_29.5s; startup=1.3s; observed=60.2s; advancing=30.6s/0.509; waiting=29.5s; stalls=1/29.5s/max29.5s; discontinuities=1",
         "recovery_allowed": true,
         "prior_status": "verified_cloud",
         "prior_reason": "Exact live channel retained from the verified lineup behind an always-on public endpoint.",
