@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-08-07T15:53:53Z",
-  "updated_at": "2026-12-21T03:34:05Z",
-  "run_count": 2758,
+  "updated_at": "2026-12-21T03:53:21Z",
+  "run_count": 2759,
   "targets": {
     "france::TF1": {
       "families": {
@@ -1959,9 +1959,9 @@
           "qualified": false
         },
         "catalog:paratv-canalplus": {
-          "attempts": 41,
-          "last_attempted_at": "2026-12-20T02:16:25Z",
-          "next_eligible_at": "2026-12-21T02:16:25Z",
+          "attempts": 42,
+          "last_attempted_at": "2026-12-21T03:53:21Z",
+          "next_eligible_at": "2026-12-22T03:53:21Z",
           "outcome": "candidates_found",
           "candidates_found": 2,
           "new_candidates": 0,
@@ -2121,11 +2121,11 @@
         },
         "626945eb3c41fd741d018c540562b8b72a84788912b2f13950714848ffb42977": {
           "first_seen_at": "2026-08-10T01:17:46Z",
-          "last_seen_at": "2026-12-20T19:42:16Z",
-          "next_eligible_at": "2026-12-27T19:42:16Z",
+          "last_seen_at": "2026-12-21T03:53:21Z",
+          "next_eligible_at": "2026-12-28T03:53:21Z",
           "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8",
-          "source": "github:iptv-org/iptv",
-          "last_outcome": "playback_failed"
+          "source": "paratv-canalplus",
+          "last_outcome": "rejected_policy"
         },
         "466b592ba643a101db6f2ccf52eab165f73ce89ee2137e82d52d777d16e4c4a2": {
           "first_seen_at": "2026-08-10T01:17:46Z",
@@ -2137,10 +2137,10 @@
         },
         "917cf89ff697d95c8620d208509c1f9e2fd9bf4237e1148c297d15b162f47273": {
           "first_seen_at": "2026-08-12T06:57:23Z",
-          "last_seen_at": "2026-12-20T06:24:09Z",
-          "next_eligible_at": "2026-12-27T06:24:09Z",
+          "last_seen_at": "2026-12-21T03:53:21Z",
+          "next_eligible_at": "2026-12-28T03:53:21Z",
           "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-clair-hd.m3u8",
-          "source": "github:Paradise-91/ParaTV",
+          "source": "paratv-canalplus",
           "last_outcome": "rejected_policy"
         },
         "7ab07ed7d4a038ab50829e1a3ea1e48d4ff95d06a135bab770edf3b6e79286a7": {
@@ -2216,7 +2216,7 @@
           "last_outcome": "current_stream"
         }
       },
-      "last_task_at": "2026-12-21T03:34:05Z"
+      "last_task_at": "2026-12-21T03:53:21Z"
     },
     "france::ARTE": {
       "families": {
@@ -11912,9 +11912,9 @@
           "qualified": false
         },
         "catalog:paratv-france": {
-          "attempts": 92,
-          "last_attempted_at": "2026-12-20T02:16:25Z",
-          "next_eligible_at": "2026-12-21T02:16:25Z",
+          "attempts": 93,
+          "last_attempted_at": "2026-12-21T03:53:21Z",
+          "next_eligible_at": "2026-12-22T03:53:21Z",
           "outcome": "candidates_found",
           "candidates_found": 1,
           "new_candidates": 0,
@@ -12006,8 +12006,8 @@
         },
         "86e6304343b9792363afa2aa44cbe4da9ac1d192db78b0bea04e79915bc83d48": {
           "first_seen_at": "2026-09-04T12:33:00Z",
-          "last_seen_at": "2026-12-20T02:16:25Z",
-          "next_eligible_at": "2026-12-27T02:16:25Z",
+          "last_seen_at": "2026-12-21T03:53:21Z",
+          "next_eligible_at": "2026-12-28T03:53:21Z",
           "url": "https://origin-m6web.live.6cloud.fr/out/v1/6play/6play-gulli/cmaf_q2hyb21h/hls-short-sd.m3u8",
           "source": "paratv-france",
           "last_outcome": "candidate_cooldown"
@@ -12021,138 +12021,10 @@
           "last_outcome": "current_stream"
         }
       },
-      "last_task_at": "2026-12-21T03:34:05Z"
+      "last_task_at": "2026-12-21T03:53:21Z"
     }
   },
   "runs": [
-    {
-      "at": "2026-12-05T00:32:09Z",
-      "wide": false,
-      "tasks": [
-        {
-          "country": "france",
-          "target": "CStar",
-          "family": "github-repo:iptv-org~iptv:exact_name_hls",
-          "candidates_found": 0,
-          "new_candidates": 0,
-          "qualified": false,
-          "next_eligible_at": "2026-12-12T00:32:09Z"
-        },
-        {
-          "country": "france",
-          "target": "Canal+",
-          "family": "github-repo:schumijo~iptv:exact_name_hls",
-          "candidates_found": 0,
-          "new_candidates": 0,
-          "qualified": false,
-          "next_eligible_at": "2026-12-12T00:32:09Z"
-        },
-        {
-          "country": "algeria",
-          "target": "Samira TV",
-          "family": "github:official_host",
-          "candidates_found": 0,
-          "new_candidates": 0,
-          "qualified": false,
-          "next_eligible_at": "2026-12-12T00:32:09Z"
-        },
-        {
-          "country": "france",
-          "target": "France 2",
-          "family": "catalog:paratv-france",
-          "candidates_found": 2,
-          "new_candidates": 0,
-          "qualified": false,
-          "next_eligible_at": "2026-12-06T00:32:09Z"
-        },
-        {
-          "country": "france",
-          "target": "France 5",
-          "family": "catalog:iptv-org-fr",
-          "candidates_found": 1,
-          "new_candidates": 0,
-          "qualified": false,
-          "next_eligible_at": "2026-12-06T00:32:09Z"
-        },
-        {
-          "country": "france",
-          "target": "W9",
-          "family": "catalog:paratv-france",
-          "candidates_found": 0,
-          "new_candidates": 0,
-          "qualified": false,
-          "next_eligible_at": "2026-12-06T00:32:09Z"
-        },
-        {
-          "country": "france",
-          "target": "CNEWS",
-          "family": "github-repo:iptv-org~iptv:exact_name_hls",
-          "candidates_found": 3,
-          "new_candidates": 0,
-          "qualified": false,
-          "next_eligible_at": "2026-12-12T00:32:09Z"
-        },
-        {
-          "country": "france",
-          "target": "Gulli",
-          "family": "catalog:paratv-canalplus",
-          "candidates_found": 0,
-          "new_candidates": 0,
-          "qualified": false,
-          "next_eligible_at": "2026-12-06T00:32:09Z"
-        }
-      ],
-      "deferred_targets": [
-        {
-          "country": "france",
-          "target": "M6",
-          "next_eligible_at": "2026-12-05T00:32:09Z",
-          "reason": "run_budget"
-        },
-        {
-          "country": "algeria",
-          "target": "TV1 / Programme National",
-          "next_eligible_at": "2026-12-05T00:32:09Z",
-          "reason": "run_budget"
-        },
-        {
-          "country": "france",
-          "target": "6ter",
-          "next_eligible_at": "2026-12-05T00:32:09Z",
-          "reason": "run_budget"
-        },
-        {
-          "country": "france",
-          "target": "France 3",
-          "next_eligible_at": "2026-12-05T00:32:09Z",
-          "reason": "run_budget"
-        },
-        {
-          "country": "algeria",
-          "target": "El Heddaf TV",
-          "next_eligible_at": "2026-12-05T00:32:09Z",
-          "reason": "run_budget"
-        },
-        {
-          "country": "algeria",
-          "target": "Echorouk TV",
-          "next_eligible_at": "2026-12-05T00:32:09Z",
-          "reason": "run_budget"
-        },
-        {
-          "country": "algeria",
-          "target": "TV3 / A3",
-          "next_eligible_at": "2026-12-05T00:32:09Z",
-          "reason": "run_budget"
-        },
-        {
-          "country": "algeria",
-          "target": "Echorouk News",
-          "next_eligible_at": "2026-12-05T00:32:09Z",
-          "reason": "run_budget"
-        }
-      ]
-    },
     {
       "at": "2026-12-05T01:15:07Z",
       "wide": false,
@@ -41031,6 +40903,87 @@
         {
           "country": "france",
           "target": "France 2",
+          "next_eligible_at": "2026-12-21T04:44:44Z"
+        },
+        {
+          "country": "france",
+          "target": "W9",
+          "next_eligible_at": "2026-12-21T04:18:55Z"
+        },
+        {
+          "country": "france",
+          "target": "6ter",
+          "next_eligible_at": "2026-12-21T04:18:55Z"
+        },
+        {
+          "country": "france",
+          "target": "Canal+",
+          "next_eligible_at": "2026-12-21T04:44:44Z"
+        },
+        {
+          "country": "france",
+          "target": "CStar",
+          "next_eligible_at": "2026-12-21T04:44:44Z"
+        },
+        {
+          "country": "algeria",
+          "target": "Samira TV",
+          "next_eligible_at": "2026-12-21T04:44:44Z"
+        },
+        {
+          "country": "algeria",
+          "target": "El Heddaf TV",
+          "next_eligible_at": "2026-12-21T06:18:10Z"
+        },
+        {
+          "country": "algeria",
+          "target": "Echorouk News",
+          "next_eligible_at": "2026-12-21T04:18:55Z"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-21T03:53:21Z",
+      "wide": false,
+      "tasks": [
+        {
+          "country": "france",
+          "target": "CNEWS",
+          "family": "catalog:paratv-canalplus",
+          "candidates_found": 2,
+          "new_candidates": 0,
+          "qualified": false,
+          "next_eligible_at": "2026-12-22T03:53:21Z"
+        },
+        {
+          "country": "france",
+          "target": "Gulli",
+          "family": "catalog:paratv-france",
+          "candidates_found": 1,
+          "new_candidates": 0,
+          "qualified": false,
+          "next_eligible_at": "2026-12-22T03:53:21Z"
+        }
+      ],
+      "deferred_targets": [
+        {
+          "country": "france",
+          "target": "France 2",
+          "next_eligible_at": "2026-12-21T04:44:44Z"
+        },
+        {
+          "country": "france",
+          "target": "France 3",
+          "next_eligible_at": "2026-12-21T04:18:55Z"
+        },
+        {
+          "country": "france",
+          "target": "M6",
+          "next_eligible_at": "2026-12-21T04:18:55Z"
+        },
+        {
+          "country": "france",
+          "target": "France 5",
           "next_eligible_at": "2026-12-21T04:44:44Z"
         },
         {
