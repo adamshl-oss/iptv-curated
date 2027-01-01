@@ -1,4 +1,14 @@
 #EXTM3U url-tvg="https://adamshl-oss.github.io/iptv-curated/lume-epg.xml.gz"
 # Rendered from the tvops registry. Do not edit by hand.
-#EXTINF:-1 tvg-id="NBC.us@WMAQTV" tvg-name="NBC 5 Chicago News" tvg-logo="https://i.imgur.com/nxY84W5.png" tvg-country="US" tvg-chno="1" group-title="USA — Chicago local",NBC 5 Chicago News
+#EXTINF:-1 tvg-id="CBSNewsChicago.us@SD" tvg-name="CBS News Chicago" tvg-country="US" tvg-chno="1" group-title="USA — Chicago local",CBS News Chicago
+https://chicad94bd07.airspace-cdn.cbsivideo.com/live/manifest.m3u8
+#EXTINF:-1 tvg-id="NBC.us@WMAQTV" tvg-name="NBC 5 Chicago News" tvg-logo="https://i.imgur.com/nxY84W5.png" tvg-country="US" tvg-chno="2" group-title="USA — Chicago local",NBC 5 Chicago News
 https://d368vp0qqzvkid.cloudfront.net/11603/88889704/hls/master.m3u8?ads.xumo_channelId=88889704a&ads.xumo_ifaType=&ads.xumo_providerId=3818&ads.xumo_providerName=NBCNCHI
+#EXTINF:-1 tvg-id="WLSDT1247News.us@SD" tvg-name="ABC 7 Chicago" tvg-country="US" tvg-chno="3" group-title="USA — Chicago local",ABC 7 Chicago
+https://d1qf2trh7gg8ho.cloudfront.net/out/v1/a111463ca8b84ca682914801b14b7389/ADHOC-WLS-01-cmaf-manifest/ADHOC-WLS-01-index.m3u8
+#EXTINF:-1 tvg-id="CNN.us@SD" tvg-name="CNN" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" tvg-country="US" tvg-chno="4" group-title="USA — News",CNN
+#EXTVLCOPT:http-referrer=https://usnewson.com
+https://p13.usnlive.com/stream/cnn.m3u8
+#EXTINF:-1 tvg-id="FoxNewsChannel.us@SD" tvg-name="Fox News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png" tvg-country="US" tvg-chno="5" group-title="USA — News",Fox News
+#EXTVLCOPT:http-referrer=https://usnewson.com
+https://p14.usnlive.com/stream/foxnews.m3u8
